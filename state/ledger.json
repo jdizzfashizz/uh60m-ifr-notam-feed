@@ -4,7 +4,7 @@
   "lastSuccessfulBulk": "2026-12-23T23:55:55.218Z",
   "lastSuccessfulSync": "2026-12-23T23:56:07.707Z",
   "coverageThrough": "2026-12-23T00:55:55.218Z",
-  "leaseUntil": 1798110850002,
+  "leaseUntil": 0,
   "syncError": true,
   "seedRawMessageCount": 74742,
   "seedUniqueRecords": 72965,
