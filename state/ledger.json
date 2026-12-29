@@ -1,14 +1,14 @@
 {
-  "lastDataAttempt": 1798514000751,
-  "lastBulkAttempt": 1798452162774,
+  "lastDataAttempt": 1798541675640,
+  "lastBulkAttempt": 1798541675640,
   "lastSuccessfulBulk": "2026-12-28T10:02:42.774Z",
   "lastSuccessfulSync": "2026-12-28T10:02:57.043Z",
   "coverageThrough": "2026-12-27T11:02:42.774Z",
-  "leaseUntil": 0,
+  "leaseUntil": 1798542215640,
   "syncError": true,
   "seedRawMessageCount": 74742,
   "seedUniqueRecords": 72965,
-  "leaseId": "124988c3-eaff-406f-8aaa-ab0f5259cdd2",
-  "kind": "incremental",
-  "reservedBy": "52439203891"
+  "leaseId": "baf2d7a3-70b0-4553-aabc-cc804efb846a",
+  "kind": "bulk",
+  "reservedBy": "52505269645"
 }
